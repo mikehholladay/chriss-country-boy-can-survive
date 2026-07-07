@@ -2,7 +2,7 @@
 
 A country-fried Pac-Man arcade game. You're Chris — a country boy in a lifted red Chevy Avalanche — tearing through a backwoods maze collecting beers while four girls in colored dresses chase you down.
 
-**[▶ Play it here](https://PLACEHOLDER.github.io/REPO/)** *(GitHub Pages)*
+**[▶ Play it here](https://mikehholladay.github.io/chriss-country-boy-can-survive/)** *(GitHub Pages)*
 
 ## How to Play
 
